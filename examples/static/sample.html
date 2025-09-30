@@ -1,0 +1,22 @@
+<script type="importmap">
+  {
+    "imports": {
+      "preact": "/-/static-plugins/datasette-preact/preact.min.js",
+      "htm/preact": "/-/static-plugins/datasette-preact/htm-preact.min.js",
+      "preact/hooks": "/-/static-plugins/datasette-preact/preact-hooks.min.js"
+    }
+  }
+</script>
+<script type="module">
+  import {render, html, useState} from "preact";
+
+  function App() {
+    const [count, setCount] = useState(0);
+    return html`<div>
+      <p>Count: ${count}</p>
+      <button onClick=${() => setCount(count + 1)}>Increment</button>
+    </div>`;
+  }
+  
+  render(html`<${App}/>`, document.body);
+</script>

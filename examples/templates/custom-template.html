@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block extra_head %}
+{% include "datasette-preact.html" %}
+{% endblock %}
+
+{% block content %}
+
+<div id="app"></div>
+
+<script type="module">
+  import {render, html, useState} from "preact";
+  function App() {
+    const [count, setCount] = useState(0);
+    return html`<div>
+      <h1>datsette-preact example: custom template</h1>
+      <p>This is a custom template using datasette-preact.</p>
+
+      
+      <p>Count: ${count}</p>
+      <button onClick=${() => setCount(count + 1)}>Increment</button>
+    </div>`;
+  }
+  render(html`<${App}/>`, app);
+</script>
+{% endblock %}

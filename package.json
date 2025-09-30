@@ -1,0 +1,22 @@
+{
+  "name": "datasette-preact",
+  "version": "1.0.0",
+  "description": "[![PyPI](https://img.shields.io/pypi/v/datasette-preact.svg)](https://pypi.org/project/datasette-preact/) [![Changelog](https://img.shields.io/github/v/release/datasette/datasette-preact?include_prereleases&label=changelog)](https://github.com/datasette/datasette-preact/releases) [![Tests](https://github.com/datasette/datasette-preact/actions/workflows/test.yml/badge.svg)](https://github.com/datasette/datasette-preact/actions/workflows/test.yml) [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/datasette/datasette-preact/blob/main/LICENSE)",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "esbuild": "^0.25.10"
+  },
+  "dependencies": {
+    "htm": "^3.1.1",
+    "preact": "^10.27.2"
+  }
+}
