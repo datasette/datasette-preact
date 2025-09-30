@@ -1,7 +1,7 @@
 [project]
 name = "datasette-preact"
-version = "0.1"
-description = "Pure-bundled Preact JavaScript for easy interactive JS Datasette plugins"
+version = "0.0.1"
+description = "Pre-bundled Preact for easy interactive JS Datasette plugins"
 readme = "README.md"
 authors = [{name = "Alex Garcia"}]
 license = "Apache-2.0"
